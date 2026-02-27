@@ -1,0 +1,227 @@
+{
+  "series_name": "Becoming More Effective in Less Time - TEST SERIES",
+  "series_type": "test",
+  "upload_required": false,
+  "episodes": [
+    {
+      "episode_number": 1,
+      "chapter": "Chapter 1: Mindset",
+      "tier_1": "Mindset",
+      "tier_2": "The Key to Unlocking Your Life",
+      "tier_3": "This concept can transform your life.",
+      "animation_name": "6",
+      "text_mode": "three_tier",
+      "timing": {
+        "tier_1_start": 60,
+        "tier_1_visible": 180,
+        "tier_2_start": 240,
+        "tier_2_visible": 360,
+        "tier_3_start": 420,
+        "tier_3_visible": 540
+      },
+      "youtube_metadata": {
+        "title": "TEST SERIES - Mindset",
+        "description": "TEST SERIES - The Key to Unlocking Your Life\n\nMindset\nThe Key to Unlocking Your Life\nThis concept can transform your life.",
+        "keywords": "test series, mindset, personal development, mindset"
+      }
+    },
+    {
+      "episode_number": 2,
+      "chapter": "Chapter 2: Confidence",
+      "tier_1": "Confidence",
+      "tier_2": "The Power of Believing in Yourself",
+      "tier_3": "This concept can transform your life.",
+      "animation_name": "6",
+      "text_mode": "three_tier",
+      "timing": {
+        "tier_1_start": 60,
+        "tier_1_visible": 180,
+        "tier_2_start": 240,
+        "tier_2_visible": 360,
+        "tier_3_start": 420,
+        "tier_3_visible": 540
+      },
+      "youtube_metadata": {
+        "title": "TEST SERIES - Confidence",
+        "description": "TEST SERIES - The Power of Believing in Yourself\n\nConfidence\nThe Power of Believing in Yourself\nThis concept can transform your life.",
+        "keywords": "test series, confidence, personal development, mindset"
+      }
+    },
+    {
+      "episode_number": 3,
+      "chapter": "Chapter 3: Alignment",
+      "tier_1": "Alignment",
+      "tier_2": "The Power of Harmony",
+      "tier_3": "This concept can transform your life.",
+      "animation_name": "6",
+      "text_mode": "three_tier",
+      "timing": {
+        "tier_1_start": 60,
+        "tier_1_visible": 180,
+        "tier_2_start": 240,
+        "tier_2_visible": 360,
+        "tier_3_start": 420,
+        "tier_3_visible": 540
+      },
+      "youtube_metadata": {
+        "title": "TEST SERIES - Alignment",
+        "description": "TEST SERIES - The Power of Harmony\n\nAlignment\nThe Power of Harmony\nThis concept can transform your life.",
+        "keywords": "test series, alignment, personal development, mindset"
+      }
+    },
+    {
+      "episode_number": 4,
+      "chapter": "Chapter 4: Becoming More Effective in Less Time",
+      "tier_1": "Becoming More Effective in Less Time",
+      "tier_2": "When it’s Time to Transform",
+      "tier_3": "This concept can transform your life.",
+      "animation_name": "6",
+      "text_mode": "three_tier",
+      "timing": {
+        "tier_1_start": 60,
+        "tier_1_visible": 180,
+        "tier_2_start": 240,
+        "tier_2_visible": 360,
+        "tier_3_start": 420,
+        "tier_3_visible": 540
+      },
+      "youtube_metadata": {
+        "title": "TEST SERIES - Becoming More Effective in Less Time",
+        "description": "TEST SERIES - When it’s Time to Transform\n\nBecoming More Effective in Less Time\nWhen it’s Time to Transform\nThis concept can transform your life.",
+        "keywords": "test series, becoming more effective in less time, personal development, mindset"
+      }
+    },
+    {
+      "episode_number": 5,
+      "chapter": "Chapter 5: Law of Love",
+      "tier_1": "Law of Love",
+      "tier_2": "The Power of Self-Love",
+      "tier_3": "This concept can transform your life.",
+      "animation_name": "6",
+      "text_mode": "three_tier",
+      "timing": {
+        "tier_1_start": 60,
+        "tier_1_visible": 180,
+        "tier_2_start": 240,
+        "tier_2_visible": 360,
+        "tier_3_start": 420,
+        "tier_3_visible": 540
+      },
+      "youtube_metadata": {
+        "title": "TEST SERIES - Law of Love",
+        "description": "TEST SERIES - The Power of Self-Love\n\nLaw of Love\nThe Power of Self-Love\nThis concept can transform your life.",
+        "keywords": "test series, law of love, personal development, mindset"
+      }
+    },
+    {
+      "episode_number": 6,
+      "chapter": "Chapter 6: Law of Connectivity",
+      "tier_1": "Law of Connectivity",
+      "tier_2": "The Power of the Human Connection",
+      "tier_3": "This concept can transform your life.",
+      "animation_name": "6",
+      "text_mode": "three_tier",
+      "timing": {
+        "tier_1_start": 60,
+        "tier_1_visible": 180,
+        "tier_2_start": 240,
+        "tier_2_visible": 360,
+        "tier_3_start": 420,
+        "tier_3_visible": 540
+      },
+      "youtube_metadata": {
+        "title": "TEST SERIES - Law of Connectivity",
+        "description": "TEST SERIES - The Power of the Human Connection\n\nLaw of Connectivity\nThe Power of the Human Connection\nThis concept can transform your life.",
+        "keywords": "test series, law of connectivity, personal development, mindset"
+      }
+    },
+    {
+      "episode_number": 7,
+      "chapter": "Chapter 7: Getting Stuck",
+      "tier_1": "Getting Stuck",
+      "tier_2": "And Getting Unstuck",
+      "tier_3": "This concept can transform your life.",
+      "animation_name": "6",
+      "text_mode": "three_tier",
+      "timing": {
+        "tier_1_start": 60,
+        "tier_1_visible": 180,
+        "tier_2_start": 240,
+        "tier_2_visible": 360,
+        "tier_3_start": 420,
+        "tier_3_visible": 540
+      },
+      "youtube_metadata": {
+        "title": "TEST SERIES - Getting Stuck",
+        "description": "TEST SERIES - And Getting Unstuck\n\nGetting Stuck\nAnd Getting Unstuck\nThis concept can transform your life.",
+        "keywords": "test series, getting stuck, personal development, mindset"
+      }
+    },
+    {
+      "episode_number": 8,
+      "chapter": "Chapter 8: Forgiveness",
+      "tier_1": "Forgiveness",
+      "tier_2": "The Power of Forgiving Ourselves & Others",
+      "tier_3": "This concept can transform your life.",
+      "animation_name": "6",
+      "text_mode": "three_tier",
+      "timing": {
+        "tier_1_start": 60,
+        "tier_1_visible": 180,
+        "tier_2_start": 240,
+        "tier_2_visible": 360,
+        "tier_3_start": 420,
+        "tier_3_visible": 540
+      },
+      "youtube_metadata": {
+        "title": "TEST SERIES - Forgiveness",
+        "description": "TEST SERIES - The Power of Forgiving Ourselves & Others\n\nForgiveness\nThe Power of Forgiving Ourselves & Others\nThis concept can transform your life.",
+        "keywords": "test series, forgiveness, personal development, mindset"
+      }
+    },
+    {
+      "episode_number": 9,
+      "chapter": "Chapter 9: Realignment",
+      "tier_1": "Realignment",
+      "tier_2": "Meditation, Affirmations, & Inspiration",
+      "tier_3": "This concept can transform your life.",
+      "animation_name": "6",
+      "text_mode": "three_tier",
+      "timing": {
+        "tier_1_start": 60,
+        "tier_1_visible": 180,
+        "tier_2_start": 240,
+        "tier_2_visible": 360,
+        "tier_3_start": 420,
+        "tier_3_visible": 540
+      },
+      "youtube_metadata": {
+        "title": "TEST SERIES - Realignment",
+        "description": "TEST SERIES - Meditation, Affirmations, & Inspiration\n\nRealignment\nMeditation, Affirmations, & Inspiration\nThis concept can transform your life.",
+        "keywords": "test series, realignment, personal development, mindset"
+      }
+    },
+    {
+      "episode_number": 10,
+      "chapter": "Chapter 10: Mentorship",
+      "tier_1": "Mentorship",
+      "tier_2": "The Power of Not Doing it Alone",
+      "tier_3": "This concept can transform your life.",
+      "animation_name": "6",
+      "text_mode": "three_tier",
+      "timing": {
+        "tier_1_start": 60,
+        "tier_1_visible": 180,
+        "tier_2_start": 240,
+        "tier_2_visible": 360,
+        "tier_3_start": 420,
+        "tier_3_visible": 540
+      },
+      "youtube_metadata": {
+        "title": "TEST SERIES - Mentorship",
+        "description": "TEST SERIES - The Power of Not Doing it Alone\n\nMentorship\nThe Power of Not Doing it Alone\nThis concept can transform your life.",
+        "keywords": "test series, mentorship, personal development, mindset"
+      }
+    }
+  ]
+}

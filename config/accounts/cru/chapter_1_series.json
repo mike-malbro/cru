@@ -1,0 +1,142 @@
+{
+  "series_name": "Mindset Series",
+  "chapter": "Chapter 1: Mindset",
+  "description": "A 6-video series exploring the power of mindset from Cru's book 'Becoming More Effective in Less Time'",
+  "generated_at": "",
+  "upload_required": false,
+  "episodes": [
+    {
+      "episode_number": 1,
+      "topic": "Introduction to Mindset",
+      "tier_1": "Mindset",
+      "tier_2": "The foundation of everything you achieve",
+      "tier_3": "Your mindset shapes your reality. Choose it wisely.",
+      "animation_name": "6",
+      "text_mode": "three_tier",
+      "timing": {
+        "tier_1_start": 60,
+        "tier_1_visible": 180,
+        "tier_2_start": 240,
+        "tier_2_visible": 360,
+        "tier_3_start": 420,
+        "tier_3_visible": 540
+      },
+      "youtube_metadata": {
+        "title": "Mindset Series - Introduction to Mindset",
+        "description": "Introduction to Mindset\n\nMindset\nThe foundation of everything you achieve\nYour mindset shapes your reality. Choose it wisely.",
+        "keywords": "introduction to mindset, mindset, personal development, cru"
+      }
+    },
+    {
+      "episode_number": 2,
+      "topic": "Fixed vs Growth Mindset",
+      "tier_1": "Growth",
+      "tier_2": "Fixed limits you. Growth expands you.",
+      "tier_3": "Choose to grow. Every challenge is an opportunity to learn.",
+      "animation_name": "6",
+      "text_mode": "three_tier",
+      "timing": {
+        "tier_1_start": 60,
+        "tier_1_visible": 180,
+        "tier_2_start": 240,
+        "tier_2_visible": 360,
+        "tier_3_start": 420,
+        "tier_3_visible": 540
+      },
+      "youtube_metadata": {
+        "title": "Mindset Series - Fixed vs Growth Mindset",
+        "description": "Fixed vs Growth Mindset\n\nGrowth\nFixed limits you. Growth expands you.\nChoose to grow. Every challenge is an opportunity to learn.",
+        "keywords": "fixed vs growth mindset, mindset, personal development, cru"
+      }
+    },
+    {
+      "episode_number": 3,
+      "topic": "How Mindset Shapes Reality",
+      "tier_1": "Perception",
+      "tier_2": "Your thoughts become your world",
+      "tier_3": "What you believe, you become. Transform your thinking today.",
+      "animation_name": "6",
+      "text_mode": "three_tier",
+      "timing": {
+        "tier_1_start": 60,
+        "tier_1_visible": 180,
+        "tier_2_start": 240,
+        "tier_2_visible": 360,
+        "tier_3_start": 420,
+        "tier_3_visible": 540
+      },
+      "youtube_metadata": {
+        "title": "Mindset Series - How Mindset Shapes Reality",
+        "description": "How Mindset Shapes Reality\n\nPerception\nYour thoughts become your world\nWhat you believe, you become. Transform your thinking today.",
+        "keywords": "how mindset shapes reality, mindset, personal development, cru"
+      }
+    },
+    {
+      "episode_number": 4,
+      "topic": "Breaking Limiting Beliefs",
+      "tier_1": "Break Free",
+      "tier_2": "Your limits exist only in your mind",
+      "tier_3": "Identify the belief. Challenge it. Replace it with truth.",
+      "animation_name": "6",
+      "text_mode": "three_tier",
+      "timing": {
+        "tier_1_start": 60,
+        "tier_1_visible": 180,
+        "tier_2_start": 240,
+        "tier_2_visible": 360,
+        "tier_3_start": 420,
+        "tier_3_visible": 540
+      },
+      "youtube_metadata": {
+        "title": "Mindset Series - Breaking Limiting Beliefs",
+        "description": "Breaking Limiting Beliefs\n\nBreak Free\nYour limits exist only in your mind\nIdentify the belief. Challenge it. Replace it with truth.",
+        "keywords": "breaking limiting beliefs, mindset, personal development, cru"
+      }
+    },
+    {
+      "episode_number": 5,
+      "topic": "Cultivating a Positive Mindset",
+      "tier_1": "Cultivate",
+      "tier_2": "Positivity is a practice, not a gift",
+      "tier_3": "Daily gratitude and intention build an unshakeable mindset.",
+      "animation_name": "6",
+      "text_mode": "three_tier",
+      "timing": {
+        "tier_1_start": 60,
+        "tier_1_visible": 180,
+        "tier_2_start": 240,
+        "tier_2_visible": 360,
+        "tier_3_start": 420,
+        "tier_3_visible": 540
+      },
+      "youtube_metadata": {
+        "title": "Mindset Series - Cultivating a Positive Mindset",
+        "description": "Cultivating a Positive Mindset\n\nCultivate\nPositivity is a practice, not a gift\nDaily gratitude and intention build an unshakeable mindset.",
+        "keywords": "cultivating a positive mindset, mindset, personal development, cru"
+      }
+    },
+    {
+      "episode_number": 6,
+      "topic": "Mindset in Action",
+      "tier_1": "Act Now",
+      "tier_2": "Knowledge without action is just potential",
+      "tier_3": "Take one step today. Your mindset transformation starts now.",
+      "animation_name": "6",
+      "text_mode": "three_tier",
+      "timing": {
+        "tier_1_start": 60,
+        "tier_1_visible": 180,
+        "tier_2_start": 240,
+        "tier_2_visible": 360,
+        "tier_3_start": 420,
+        "tier_3_visible": 540
+      },
+      "youtube_metadata": {
+        "title": "Mindset Series - Mindset in Action",
+        "description": "Mindset in Action\n\nAct Now\nKnowledge without action is just potential\nTake one step today. Your mindset transformation starts now.",
+        "keywords": "mindset in action, mindset, personal development, cru"
+      }
+    }
+  ]
+}
+

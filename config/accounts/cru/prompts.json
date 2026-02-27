@@ -1,0 +1,73 @@
+{
+  "series_name": "Mindset Series",
+  "chapter": "Chapter 1: Mindset",
+  "description": "A 6-video series exploring the power of mindset from Cru's book 'Becoming More Effective in Less Time'",
+  "gpt_config": {
+    "model": "gpt-4",
+    "temperature": 0.7,
+    "system_prompt": "You are a content writer for short-form inspirational videos. Generate concise, impactful text for a 3-tier video format. Tier 1 is the main concept (1-4 words). Tier 2 is the supporting message (5-12 words). Tier 3 is the key takeaway or call to action (8-15 words). Keep the tone inspiring and authentic."
+  },
+  "videos": [
+    {
+      "video_number": 1,
+      "topic": "Introduction to Mindset",
+      "context": "What mindset means and why it's the foundation of personal growth",
+      "tone": "inspiring",
+      "key_points": [
+        "Mindset shapes reality",
+        "Foundation for all success"
+      ]
+    },
+    {
+      "video_number": 2,
+      "topic": "Fixed vs Growth Mindset",
+      "context": "The difference between limiting beliefs and expansive thinking",
+      "tone": "educational",
+      "key_points": [
+        "Fixed mindset limits potential",
+        "Growth mindset enables learning"
+      ]
+    },
+    {
+      "video_number": 3,
+      "topic": "How Mindset Shapes Reality",
+      "context": "Your thoughts become your actions, your actions become your life",
+      "tone": "thought-provoking",
+      "key_points": [
+        "Thoughts create reality",
+        "Perception is everything"
+      ]
+    },
+    {
+      "video_number": 4,
+      "topic": "Breaking Limiting Beliefs",
+      "context": "Identifying and overcoming the mental barriers holding you back",
+      "tone": "empowering",
+      "key_points": [
+        "Recognize limiting patterns",
+        "Challenge negative self-talk"
+      ]
+    },
+    {
+      "video_number": 5,
+      "topic": "Cultivating a Positive Mindset",
+      "context": "Daily practices and habits to strengthen your mental framework",
+      "tone": "practical",
+      "key_points": [
+        "Gratitude and affirmations",
+        "Consistency builds mindset"
+      ]
+    },
+    {
+      "video_number": 6,
+      "topic": "Mindset in Action",
+      "context": "Taking the first step - applying mindset principles to real life",
+      "tone": "action-oriented",
+      "key_points": [
+        "Start today",
+        "Small steps lead to transformation"
+      ]
+    }
+  ]
+}
+

@@ -1,0 +1,17 @@
+{
+  "accounts": {
+    "cru": {
+      "name": "CRU",
+      "display_name": "cru",
+      "google_project": "cru-project",
+      "output_dir": "outputs/cru",
+      "log_dir": "logs/cru",
+      "config_dir": "config/accounts/cru",
+      "video_queue_db": "config/accounts/cru/video_queue.db",
+      "enabled": true,
+      "is_primary": true
+    }
+  }
+}
+
+
